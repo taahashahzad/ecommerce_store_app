@@ -1,0 +1,1 @@
+flutter run --dart-define=SUPABASE_URL='https://qgtisbfxqwqmfjcqzinv.supabase.co' --dart-define=SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFndGlzYmZ4cXdxbWZqY3F6aW52Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzOTc4MjYsImV4cCI6MjA4OTk3MzgyNn0.I9wIs6-0vt2eJ8lyRTh4dwK9jg1O8kX5S_KL3R8sFlA'
